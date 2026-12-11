@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 @theme {
+    --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
     --animate-page-enter: fadeIn 0.5s ease-out forwards;
 
     @keyframes fadeIn {

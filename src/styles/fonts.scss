@@ -4,10 +4,12 @@
 
   ------------------------------------------------------------------- */
 :root {
-	--font-swing: "swing-king", sans-serif;
-	--font-attribute-mono: "attribute-mono", sans-serif;
-	--font-sofia-pro: "sofia-pro", sans-serif;
-	--font-greycliff-cf: "greycliff-cf", sans-serif;
+	/* Self-hosted via next/font/local (src/config/fonts.ts). Legacy names are kept
+	   so existing classes keep working: headings → Albert Sans, body → Figtree, code → JetBrains Mono. */
+	--font-swing: var(--font-figtree);
+	--font-attribute-mono: var(--font-jetbrains-mono);
+	--font-sofia-pro: var(--font-figtree);
+	--font-greycliff-cf: var(--font-albert-sans);
 
 	body {
 		.attribute-mono {

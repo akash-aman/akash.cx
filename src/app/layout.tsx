@@ -11,9 +11,9 @@ import Navigation from "components/blocks/NavMenu";
 import { RegisterPWA } from "app/register-pwa";
 import Script from "next/script";
 import { metadata, viewport } from "config/site";
+import { albertSans, figtree, jetbrainsMono } from "config/fonts";
 export { metadata, viewport };
 
-const TYPEKIT_CSS = "https://use.typekit.net/pzo7ekb.css";
 const GA_ID = "G-K5LQXQ8CTG";
 
 /**
@@ -28,22 +28,7 @@ export default function RootLayout({
     children: React.ReactNode;
 }) {
     return (
-        <html lang="en" className="dark" suppressHydrationWarning>
-            <head>
-                {/* Typekit CSS @imports p.typekit.net, a ~1.5s render-blocking chain on mobile.
-                    Load it asynchronously instead; the fonts swap in when ready. */}
-                <link rel="preconnect" href="https://use.typekit.net" crossOrigin="anonymous" />
-                <link rel="preconnect" href="https://p.typekit.net" />
-                <link rel="preload" href={TYPEKIT_CSS} as="style" />
-                <script
-                    dangerouslySetInnerHTML={{
-                        __html: `(function(){var l=document.createElement("link");l.rel="stylesheet";l.href="${TYPEKIT_CSS}";document.head.appendChild(l)})()`,
-                    }}
-                />
-                <noscript>
-                    <link rel="stylesheet" href={TYPEKIT_CSS} />
-                </noscript>
-            </head>
+        <html lang="en" className={`dark ${figtree.variable} ${albertSans.variable} ${jetbrainsMono.variable}`} suppressHydrationWarning>
             <body className="scrollbar bg-(--bg-secondary) h-svh">
                 <ApplyTheme />
                 <Navigation className="fixed z-10 w-full bottom-0 md:w-24 md:h-full md:left-0" />

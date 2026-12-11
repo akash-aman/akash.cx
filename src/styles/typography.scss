@@ -51,6 +51,8 @@ h5,
 h6 {
   color: var(--text-main);
   font-family: var(--font-greycliff-cf);
+  /* Albert Sans ships only the Black face (matches prod's greycliff-cf Black). */
+  font-weight: 900;
 }
 
 p,
